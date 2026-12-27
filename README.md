@@ -1,4 +1,4 @@
 # -todo-application.
-This is my first Assignment.
+My Daily Tasks - Todo Application using HTML and CSS
 <br>
 Author MUHAMMAD BILAL
