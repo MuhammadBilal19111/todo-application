@@ -172,4 +172,78 @@ footer {
     color: #666;
     margin-top: 20px;
 }
-c
+
+/* =========================
+   11. Tablet Responsive Design
+========================= */
+
+@media screen and (max-width: 768px) {
+
+    body {
+        padding: 12px;
+    }
+
+    main {
+        width: 100%;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    li {
+        gap: 8px;
+    }
+}
+
+/* =========================
+   12. Mobile Responsive Design
+========================= */
+
+@media screen and (max-width: 480px) {
+
+    body {
+        padding: 8px;
+    }
+
+    header {
+        padding: 20px 10px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    form {
+        flex-direction: column;
+    }
+
+    input[type="text"],
+    input[type="date"],
+    select,
+    form button {
+        width: 100%;
+    }
+
+    li {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    li button {
+        width: 100%;
+        margin: 3px 0;
+    }
+
+    footer {
+        font-size: 14px;
+    }
+}
